@@ -8,6 +8,7 @@ public class CounterTest {
     public void purchaseTest(){
         Counter c=new Counter();
         assertFalse(c.purchased_fruits(new Apple()));
+        assertTrue(c.purchased_fruits(new Banana()));
     }
 
 }
